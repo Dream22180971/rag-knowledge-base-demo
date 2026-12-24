@@ -230,6 +230,14 @@ def render_pipeline_steps(steps: List[Dict], total_time_ms: int) -> None:
 .step-done .step-indicator::after {{
   background: linear-gradient(180deg, #10b981 0%, #d1fae5 100%);
 }}
+@media (prefers-color-scheme: dark) {{
+  .pipeline-steps {{ background: #172033; border-color: #334155; box-shadow: none; }}
+  .pipeline-steps-header, .step-item {{ border-color: #28364d; }}
+  .step-item:hover {{ background: #1e293b; }}
+  .pipeline-steps-title, .step-name {{ color: #e2e8f0; }}
+  .step-detail {{ color: #94a3b8; }}
+  .step-time {{ color: #cbd5e1; background: #243147; }}
+}}
 </style>
 
 <div class="pipeline-steps">
