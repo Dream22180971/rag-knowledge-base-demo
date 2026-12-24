@@ -13,6 +13,21 @@ chroma_db/
 faiss_store/
 faiss_index.pkl
 
+# 序列化产物（可能把 client.api_key 一起 pickle 进去，禁止入库）
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.npz
+*.h5
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+data/*.bin
+
 # IDE
 .vscode/
 .idea/
